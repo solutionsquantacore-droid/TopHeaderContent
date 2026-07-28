@@ -16,8 +16,8 @@
     "app_package": "com.quantacore.bhavarth"
   },
   {
-    "thumbnail_hindi": "http://github.com/solutionsquantacore-droid/TopHeaderContent/blob/main/bhavarth/bhakt_charitra_banner_hi.webp",
-    "thumbnail_english": "http://github.com/solutionsquantacore-droid/TopHeaderContent/blob/main/bhavarth/bhakt_charitra_banner_en.webp",
+    "thumbnail_hindi": "https://github.com/solutionsquantacore-droid/TopHeaderContent/blob/main/bhavarth/bhakt_charitra_banner_hi.webp",
+    "thumbnail_english": "https://github.com/solutionsquantacore-droid/TopHeaderContent/blob/main/bhavarth/bhakt_charitra_banner_en.webp",
     "action_button_hindi": "अब देखिए",
     "action_button_english": "Play Now",
     "deeplink": "https://quantacoresolutions.in/bhakt_charitra",
