@@ -16,6 +16,14 @@
     "app_package": "com.quantacore.bhavarth"
   },
   {
+    "thumbnail_hindi": "https://github.com/solutionsquantacore-droid/TopHeaderContent/blob/main/bhavarth/social_saver_hi.webp",
+    "thumbnail_english": "https://github.com/solutionsquantacore-droid/TopHeaderContent/blob/main/bhavarth/social_saver.webp",
+    "action_button_hindi": "इंस्टॉल करे",
+    "action_button_english": "Install",
+    "deeplink": "https://play.google.com/store/apps/details?id=com.quantacore.socialsaver",
+    "app_package": "com.quantacore.bhavarth"
+  },
+  {
     "thumbnail_hindi": "https://github.com/solutionsquantacore-droid/TopHeaderContent/blob/main/bhavarth/bhakt_charitra_banner_hi.webp",
     "thumbnail_english": "https://github.com/solutionsquantacore-droid/TopHeaderContent/blob/main/bhavarth/bhakt_charitra_banner_en.webp",
     "action_button_hindi": "अब देखिए",
