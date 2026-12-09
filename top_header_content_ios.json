@@ -1,0 +1,16 @@
+[
+  {
+    "thumbnail_hindi": "https://github.com/solutionsquantacore-droid/TopHeaderContent/blob/main/bhavarth/bhakt_charitra_banner_hi.webp",
+    "thumbnail_english": "https://github.com/solutionsquantacore-droid/TopHeaderContent/blob/main/bhavarth/bhakt_charitra_banner_en.webp",
+    "action_button_hindi": "अब देखिए",
+    "action_button_english": "Play Now",
+    "deeplink": "https://quantacoresolutions.in/bhakt_charitra"
+  },
+  {
+    "thumbnail_hindi": "https://github.com/solutionsquantacore-droid/TopHeaderContent/blob/main/bhavarth/wallpaper_share_banner_hi.webp",
+    "thumbnail_english": "https://github.com/solutionsquantacore-droid/TopHeaderContent/blob/main/bhavarth/wallpaper_share_banner_en.webp",
+    "action_button_hindi": "शेयर करे",
+    "action_button_english": "Share",
+    "deeplink": "https://quantacoresolutions.in/wallpaper"
+  }
+]
